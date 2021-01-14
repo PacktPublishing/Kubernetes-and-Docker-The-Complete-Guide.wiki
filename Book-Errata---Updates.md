@@ -6,7 +6,14 @@ The KinD delete cluster command is missing a dash on the name option, the correc
   
      > kind delete cluster --name <cluster name> 
   
-### Chapter 4  
+### Chapter 4   
+**Page 100 - HAProxy Docker run command update**  
+The editing process corrected the container name to HAProxy, the name must be lowercase, the correct command syntax has been updated below.  
+  
+     > docker run --name HAProxy-workers-lb -d -p 80:80 -p 443:443 -v ~/HAProxy:/usr/local/etc/HAProxy:ro haproxy -f /usr/local/etc/HAProxy/HAProxy.cfg  
+
+### Chapter 5    
 **Page 118 - Cluster Commands Table**  
 The book was created using Kubernetes 1.18, in Kubernetes 1.19 the **-restart** option has been deprecated and no longer works.   We are adding this to the Wiki to inform readers about the update in 1.19.   More updates will be noted on this Wiki page as Kubernetes versions change / deprecate objects or API calls.  Thanks to Walter Lee for pointing this note out to us.
+
 
