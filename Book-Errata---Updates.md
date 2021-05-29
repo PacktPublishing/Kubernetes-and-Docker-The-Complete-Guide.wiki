@@ -15,5 +15,9 @@ The editing process corrected the container name to HAProxy, the name must be lo
 ### Chapter 5    
 **Page 118 - Cluster Commands Table**  
 The book was created using Kubernetes 1.18, in Kubernetes 1.19 the **-restart** option has been deprecated and no longer works.   We are adding this to the Wiki to inform readers about the update in 1.19.   More updates will be noted on this Wiki page as Kubernetes versions change / deprecate objects or API calls.  Thanks to Walter Lee for pointing this note out to us.
-
-
+  
+### Chapter 6     
+**Page 169/170 - UNDERSTANDING METALLB'S CONFIGURATION FILE **  
+To retrieve the correct CIDR range that the KinD cluster is using, you need to inspect the network bridge called kind.  In the book, it states to inspect the bridge network, which is the default Docker bridge network.   Instead, you will need to insect the kind bridge network using the following command:  
+  
+     > docker network inspect kind
