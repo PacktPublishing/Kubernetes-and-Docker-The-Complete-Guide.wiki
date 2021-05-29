@@ -18,6 +18,7 @@ The book was created using Kubernetes 1.18, in Kubernetes 1.19 the **-restart** 
   
 ### Chapter 6     
 **Page 169/170 - UNDERSTANDING METALLB'S CONFIGURATION FILE **  
-To retrieve the correct CIDR range that the KinD cluster is using, you need to inspect the network bridge called kind.  In the book, it states to inspect the bridge network, which is the default Docker bridge network.   Instead, you will need to insect the kind bridge network using the following command:  
+To retrieve the correct CIDR range that the KinD cluster is using, you need to inspect the network bridge called kind.  
+In the book, it states to inspect the bridge network, which is the default Docker bridge network.  This was correct when the chapter was written, when KinD 0.7 was used.   In KinD 0.8 the default network for KinD Clusters was changed to a new bridge that is created by KinD, called kind.  Therefore, on KinD 0.8 and above, you will need to insect the kind bridge network using the following command:  
   
      > docker network inspect kind
